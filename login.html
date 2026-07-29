@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | MFM</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="login.css">
+</head>
+<body>
+    <header>
+        <div class="brand">
+            <img src="image-removebg-preview.png" alt="MFM Logo" height="60px" width="80px">
+            <h1>MFM WORLD WIDE</h1>
+        </div>
+        <button class="menu-toggle" aria-label="Toggle menu">☰</button>
+        <nav class="site-nav">
+            <a href="index.html">HOME</a>
+            <a href="about.html">ABOUT US</a>
+            <a href="contact.html">CONTACT US</a>
+            <a href="login.html" class="active">LOGIN</a>
+            <a href="https://www.youtube.com/@MFMMinistries/streams" class="btn-live">LIVE</a>
+            <a href="#" class="btn-give">GIVE</a>
+        </nav>
+    </header>
+
+    <main class="login-page">
+        <section class="login-card">
+            <h2>Member Login</h2>
+            <p>Sign in to access prayer resources and stay connected with the ministry.</p>
+            <form id="login-form" novalidate>
+                <label for="first-name">First name</label>
+                <input id="first-name" name="first-name" type="text" placeholder="Enter your first name" required>
+
+                <label for="last-name">Last name</label>
+                <input id="last-name" name="last-name" type="text" placeholder="Enter your last name" required>
+
+                <label for="email">Email address</label>
+                <input id="email" name="email" type="email" placeholder="Enter your email" required>
+
+                <label for="password">Password</label>
+                <input id="password" name="password" type="password" placeholder="Enter your password" required>
+
+                <label for="role">Sign in as</label>
+                <select id="role" name="role">
+                    <option value="member">Member</option>
+                    <option value="worker">Worker</option>
+                </select>
+
+                <button type="submit">Sign In</button>
+            </form>
+            <p id="form-message" class="form-message" aria-live="polite"></p>
+            <p class="helper-text">Demo login: use any email and a password of at least 4 characters.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Mountain of Fire and Miracle Ministry</p>
+        <p class="head">Jesus is Lord.</p>
+        <p class="copyright">© <span id="year"></span> All Rights Reserved | Group 4 CSC | Spirit-filled Deliverance Ministry.</p>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="login.js"></script>
+</body>
+</html>

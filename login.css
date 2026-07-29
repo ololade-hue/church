@@ -1,0 +1,84 @@
+body {
+    background: linear-gradient(135deg, #f2f5ff 0%, #f9f6ff 100%);
+}
+
+.login-page {
+    min-height: 80vh;
+    display: grid;
+    place-items: center;
+    padding: 40px 20px;
+}
+
+.login-card {
+    width: min(100%, 430px);
+    background: white;
+    padding: 32px;
+    border-radius: 16px;
+    box-shadow: 0 18px 45px rgba(15, 23, 42, 0.15);
+}
+
+.login-card h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+    color: #1f2a5a;
+}
+
+.login-card p {
+    color: #5b6475;
+    margin-bottom: 20px;
+}
+
+.login-card form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.login-card label {
+    font-weight: 600;
+    color: #23304d;
+}
+
+.login-card input {
+    padding: 12px 14px;
+    border: 1px solid #d8dce8;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+.login-card button {
+    margin-top: 8px;
+    padding: 12px 16px;
+    border: none;
+    border-radius: 8px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.login-card button:hover {
+    transform: translateY(-1px);
+}
+
+.form-message {
+    margin-top: 14px;
+    font-weight: 600;
+}
+
+.form-message.success {
+    color: #1f7a4f;
+}
+
+.form-message.error {
+    color: #c92a2a;
+}
+
+.helper-text {
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+.active {
+    color: #ff7a59 !important;
+}

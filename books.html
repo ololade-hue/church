@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mountain of Fire and Miracle Ministry</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="books.css" />
+    <link rel="stylesheet" href="index.css" />
+  </head>
+
+  <body>
+    <!-- HEADER -->
+    <header>
+      <div class="brand" style="display: flex; align-items: center; gap: 12px">
+        <img
+          src="image-removebg-preview.png"
+          alt="Circular ministry logo with a mountain silhouette and flames surrounded by text Fountain of Fire and Miracles Ministries"
+          class="logo"
+          style="height: 60px; width: 80px"
+        />
+        <h1 style="margin: 0; font-size: 1.8rem">MFM WORLD WIDE</h1>
+      </div>
+      <nav
+        style="
+          display: flex;
+          flex-wrap: wrap;
+          align-items: center;
+          gap: 12px;
+          margin-top: 16px;
+        "
+      >
+        <a href="index.html">HOME</a>
+        <div class="dropdown">
+          <a href="#" class="dropdown-toggle">WHO WE ARE ▼</a>
+          <div class="dropdown-menu">
+            <a href="about.html">About Us</a>
+            <a href="mission.html">Our Mission</a>
+            <a href="leadership.html">Leadership</a>
+          </div>
+        </div>
+
+        <div class="dropdown">
+          <a href="#" class="dropdown-toggle">WHAT WE DO ▼</a>
+          <div class="dropdown-menu">
+            <a href="deliverance.html">Deliverance</a>
+            <a href="healing.html">Healing</a>
+          </div>
+        </div>
+
+        <div class="dropdown">
+          <a href="#" class="dropdown-toggle">RESOURCES ▼</a>
+          <div class="dropdown-menu">
+            <a href="books.html">Books</a>
+            <a href="service.html">Services</a>
+            <a href="prayers.html">Prayers</a>
+            <a href="testimony.html">Testimonies</a>
+          </div>
+        </div>
+
+        <a href="contact.html">CONTACT US</a>
+        <a
+          href="https://www.youtube.com/@MFMMinistries/streams"
+          class="btn-live"
+          >LIVE</a
+        >
+        <a href="#" class="btn-give">GIVE</a>
+      </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+      <h2>Welcome to Mountain of Fire and Miracle Ministry E-books</h2>
+      <p>
+        Get Spirit-filled Books for deliverance, healing, and spiritual
+        transformation.
+      </p>
+    </section>
+
+    <!-- MAIN CONTENT -->
+    <main>
+      <!-- SEARCH & FILTER -->
+      <div class="controls">
+        <input
+          type="text"
+          id="searchInput"
+          placeholder="Search books or topics..."
+          class="search-input"
+        />
+        <select id="categoryFilter" class="category-select">
+          <option value="all">All Categories</option>
+          <option value="spiritual">Spiritual Books</option>
+          <option value="prayer">Prayer Books</option>
+          <option value="deliverance">Deliverance Books</option>
+          <option value="faith">Faith Books</option>
+        </select>
+        <button id="openFormBtn" class="btn-add">+ Add Book</button>
+      </div>
+
+      <!-- BOOKS GRID -->
+      <div id="booksContainer" class="books-container">
+        <!-- Sample Book Card 1 -->
+        <div class="book-card">
+          <h3>Power of Prayer</h3>
+          <p class="category">Category: <strong>Prayer Books</strong></p>
+          <p>
+            Discover the transformative power of prayer and develop a deeper
+            connection with God through practical daily prayers.
+          </p>
+          <button>View Details</button>
+        </div>
+
+        <!-- Sample Book Card 2 -->
+        <div class="book-card">
+          <h3>Deliverance Manual</h3>
+          <p class="category">Category: <strong>Deliverance Books</strong></p>
+          <p>
+            Complete guide to spiritual deliverance including binding, loosing,
+            and practical warfare prayers.
+          </p>
+          <button>View Details</button>
+        </div>
+
+        <!-- Sample Book Card 3 -->
+        <div class="book-card">
+          <h3>Walking in Faith</h3>
+          <p class="category">Category: <strong>Faith Books</strong></p>
+          <p>
+            Build unshakeable faith and trust in God's promises through biblical
+            principles and daily affirmations.
+          </p>
+          <button>View Details</button>
+        </div>
+
+        <!-- Sample Book Card 4 -->
+        <div class="book-card">
+          <h3>Spiritual Warfare</h3>
+          <p class="category">Category: <strong>Spiritual Books</strong></p>
+          <p>
+            Equip yourself with spiritual weapons to overcome every challenge
+            and stand victorious in Christ.
+          </p>
+          <button>View Details</button>
+        </div>
+        <!-- Sample Book Card 5 -->
+        <div class="book-card">
+          <h3>Journey</h3>
+          <p class="category">Category: <strong>Motivational Book</strong></p>
+          <p>
+            Documents Pastor D.K Olukoya's journey. It also has some keys and
+            lesson to get to the top and remain at the top.
+          </p>
+          <button>learn more</button>
+        </div>
+        <!-- Sample Book Card 6 - Bible -->
+        <div class="book-card">
+          <h3>Power Scriptures</h3>
+          <p class="category">Category: <strong>Bible</strong></p>
+          <p>
+            The word of God. Genesis to 2 Chronicles - Read and explore the holy
+            scriptures.
+          </p>
+          <a href="bible.html" class="btn-bible" style="display: block"
+            >View scriptures</a
+          >
+        </div>
+
+        <div class="service-card">
+          <div class="icon">🔥</div>
+          <h3>Power Must Change Hands prayer points</h3>
+          <p>Get the June's pwer must change hands service.</p>
+          <a
+            href="https://mfmstorage.blob.core.windows.net/docs/2026/PMCH/PMCHJune2026_(2)-20260527210714.pdf"
+            style="display: block"
+            class="button-link"
+            >Go to Page</a
+          >
+        </div>
+
+        <div class="view-all">
+          <a href="https://mfmebooks.com/" target="_blank" class="btn-bible"
+            >View All Books</a
+          >
+        </div>
+      </div>
+      <div class="view-all">
+        <a href="https://mfmebooks.com/" class="view-all-btn"
+          >download Ebooks →</a
+        >
+      </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+      <p>Mountain of Fire and Miracle Ministry</p>
+      <p class="footer-quote">Jesus is Lord.</p>
+      <p class="copyright">
+        © 2026 All Rights Reserved | Spirit-filled Deliverance Ministry
+      </p>
+      <div class="footer-links">
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+        <a href="https://youtube.com">Contact</a>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,111 @@
+
+
+* {
+    margin: 0;          
+    padding: 0;         
+    box-sizing: border-box;
+    font-family: cursive;
+}
+/* Container that holds all books - centered and max width */
+.bible-container {
+    max-width: 900px;  /* Don't let it get wider than 900px */
+    margin: 0 auto;    /* Center it on page */
+    padding: 0 20px;   /* Add 20px space on left/right */
+}
+
+/* Style for each book section */
+.bible-book {     /* White background */
+    padding: 25px;               /* Space inside the box */
+    margin-bottom: 25px;         /* Space below each book */
+    border-radius: 8px;          /* Round the corners */
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);  /* Light shadow effect */
+    border-left: 5px solid #667eea; 
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    
+}
+
+/* When you hover over a book, make it pop up */
+.bible-book:hover {
+    box-shadow: 0 5px 15px rgba(201, 2, 250, 0.644);  /* Bigger shadow when hover */
+    transform: translateX(-5px);  /* Move up slightly */
+}
+
+/* Book title (Genesis, Exodus, etc) */
+.bible-book h2 {
+    color: #9907d3;      /* Purple color */
+    font-size: 28px;     /* Large text */
+    margin: 0 0 10px 0;  /* Space below title */
+    padding-bottom: 15px;
+    border-bottom: 2px solid #667eea;  /* Line under title */
+}
+
+/* Book introduction text (small description) */
+.book-intro {
+    color: #666;         /* Gray text */
+    font-size: 14px;
+    font-style: italic;  /* Slanted text */
+    margin: 10px 0 20px 0;
+}
+
+/* Chapter headings (Chapter 1:1, Chapter 3:14, etc) */
+.bible-book h3 {
+    color: #667eea;      /* Purple-blue color */
+    font-size: 16px;
+    margin-top: 20px;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+/* Verse text (the actual Bible verses) */
+.bible-book p {
+    color: #333;         /* Dark gray/black text */
+    font-size: 16px;
+    line-height: 1.8;    /* Space between lines */
+    margin: 10px 0;      /* Space above and below */
+    font-family: 'Georgia', serif;  /* Nice serif font */
+}
+
+/* ===== RESPONSIVE DESIGN: Make it work on phones ===== */
+
+/* For tablets and smaller screens */
+@media (max-width: 768px) {
+    .bible-book {
+        padding: 20px;      /* Less padding on small screens */
+        margin-bottom: 20px;
+    }
+
+    .bible-book h2 {
+        font-size: 22px;    /* Smaller title */
+    }
+
+    .bible-book h3 {
+        font-size: 14px;    /* Smaller chapter headings */
+    }
+
+    .bible-book p {
+        font-size: 15px;    /* Smaller text */
+    }
+}
+
+
+
+/* For phones */
+@media (max-width: 480px) {
+    .bible-container {
+        padding: 0 10px;    /* Less side padding */
+    }
+
+    .bible-book {
+        padding: 15px;      /* Even less padding */
+        border-left-width: 4px;
+    }
+
+    .bible-book h2 {
+        font-size: 18px;    /* Even smaller */
+    }
+
+    .bible-book p {
+        font-size: 14px;    /* Smaller text on phones */
+        line-height: 1.6;
+    }
+}
